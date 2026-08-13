@@ -1,0 +1,71 @@
+original_column,source_unit,normalized_unit,conversion_factor,conversion,concentration_like
+acetaldehyde,not stated,mg/L,1.0,assumed mg/L,True
+CS2,not stated,mg/L,1.0,assumed mg/L,True
+DES,not stated,mg/L,1.0,assumed mg/L,True
+DMS,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_2.methyl_butyrate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_acetate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_decanoate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_hexanoate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_isovalerate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_octanoate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl_propionate,not stated,mg/L,1.0,assumed mg/L,True
+H2S,not stated,mg/L,1.0,assumed mg/L,True
+isoamyl_alcohol,not stated,mg/L,1.0,assumed mg/L,True
+isobutanol,not stated,mg/L,1.0,assumed mg/L,True
+isobutyl_acetate,not stated,mg/L,1.0,assumed mg/L,True
+isopentyl_acetate,not stated,mg/L,1.0,assumed mg/L,True
+MeSH,not stated,mg/L,1.0,assumed mg/L,True
+octyl_acetate,not stated,mg/L,1.0,assumed mg/L,True
+phenethyl_acetate,not stated,mg/L,1.0,assumed mg/L,True
+phenethyl_alcohol,not stated,mg/L,1.0,assumed mg/L,True
+X4VG,not stated,mg/L,1.0,assumed mg/L,True
+SO2.mg.L.,mg/L,mg/L,1.0,kept in mg/L,True
+acetic_acid.g.L.,g/L,mg/L,1000.0,g/L -> mg/L,True
+ammonia.mg.L.,mg/L,mg/L,1.0,kept in mg/L,True
+color.EBC.,not stated,EBC,1.0,kept in native units (EBC),False
+betaglucan.mg.L.,mg/L,mg/L,1.0,kept in mg/L,True
+lactic_acid.mg.L.,mg/L,mg/L,1.0,kept in mg/L,True
+glycerol,not stated,mg/L,1.0,assumed mg/L,True
+iron,not stated,mg/L,1.0,assumed mg/L,True
+pH,not stated,pH,1.0,kept in native units (pH),False
+protein.g.L.,g/L,mg/L,1000.0,g/L -> mg/L,True
+bitterness,not stated,native index,1.0,kept in native units (native index),False
+GFS,not stated,native index,1.0,kept in native units (native index),False
+ethanol..v.v.,% v/v,mg/L,7890.0,% v/v -> mg/L (ethanol density 0.789 g/mL),True
+CO2.PSI.,PSI,PSI,1.0,kept in PSI,False
+unfermentables,not stated,native index,1.0,kept in native units (native index),False
+kcalperc,not stated,kcal/100 mL,1.0,kept in native units (kcal/100 mL),False
+X2.3.butanedione,not stated,mg/L,1.0,assumed mg/L,True
+X3.methylbutanal,not stated,mg/L,1.0,assumed mg/L,True
+ethyl.isobutyrate,not stated,mg/L,1.0,assumed mg/L,True
+ethyl.butyrate,not stated,mg/L,1.0,assumed mg/L,True
+X2.methyltetrahydrofuran.3.one,not stated,mg/L,1.0,assumed mg/L,True
+methylpyrazine,not stated,mg/L,1.0,assumed mg/L,True
+furfural,not stated,mg/L,1.0,assumed mg/L,True
+X3Z.hexenol,not stated,mg/L,1.0,assumed mg/L,True
+n.hexanol,not stated,mg/L,1.0,assumed mg/L,True
+styrene,not stated,mg/L,1.0,assumed mg/L,True
+ethyl.pentanoate,not stated,mg/L,1.0,assumed mg/L,True
+amyl.acetate,not stated,mg/L,1.0,assumed mg/L,True
+benzaldehyde,not stated,mg/L,1.0,assumed mg/L,True
+X5.methylfurfural,not stated,mg/L,1.0,assumed mg/L,True
+X2.ethyl.3.methylpyrazine,not stated,mg/L,1.0,assumed mg/L,True
+hexyl.acetate,not stated,mg/L,1.0,assumed mg/L,True
+benzyl.alcohol,not stated,mg/L,1.0,assumed mg/L,True
+phenylacetaldehyde,not stated,mg/L,1.0,assumed mg/L,True
+X.E..beta.ocimene,not stated,mg/L,1.0,assumed mg/L,True
+linalool,not stated,mg/L,1.0,assumed mg/L,True
+X.E..2.nonenal,not stated,mg/L,1.0,assumed mg/L,True
+diethyl.succinate,not stated,mg/L,1.0,assumed mg/L,True
+X1.alpha.terpineol,not stated,mg/L,1.0,assumed mg/L,True
+ethyl.nicotinate,not stated,mg/L,1.0,assumed mg/L,True
+citronellol,not stated,mg/L,1.0,assumed mg/L,True
+geraniol,not stated,mg/L,1.0,assumed mg/L,True
+X.E.E..2.4.decadienal,not stated,mg/L,1.0,assumed mg/L,True
+eugenol,not stated,mg/L,1.0,assumed mg/L,True
+gamma.nonalactone,not stated,mg/L,1.0,assumed mg/L,True
+X.E..beta.damascenone,not stated,mg/L,1.0,assumed mg/L,True
+E.caryophyllene,not stated,mg/L,1.0,assumed mg/L,True
+alpha.humulene,not stated,mg/L,1.0,assumed mg/L,True
+Z.nerolidol,not stated,mg/L,1.0,assumed mg/L,True

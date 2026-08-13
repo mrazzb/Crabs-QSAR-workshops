@@ -1,0 +1,29 @@
+[project]
+name = "beer-mixture-practical"
+version = "0.1.0"
+description = "Standalone one-hour practical on molecular representations using beer aroma compounds"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "deepsmiles>=1.0.1",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+    "matplotlib>=3.8",
+    "nbformat>=5.10",
+    "numpy>=1.26,<3",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "plotly>=5.24",
+    "rdkit>=2024.3.5",
+    "scikit-learn>=1.4",
+    "selfies>=2.1",
+    "torch>=2.2",
+    "torch-geometric>=2.5",
+    "transformers>=4.45",
+    "huggingface-hub>=0.24",
+    "tqdm>=4.66",
+]
+
+[tool.uv]
+# This is a notebook project, so uv manages the environment without installing
+# the project itself as a Python package.
+package = false

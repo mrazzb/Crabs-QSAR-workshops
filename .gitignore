@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+gnn_latent_vectors.csv
+.~lock.*#
