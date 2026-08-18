@@ -1,0 +1,36 @@
+[project]
+name = "beer-mixture-practical-gpu"
+version = "0.1.0"
+description = "GPU-oriented environment for the beer mixture practical"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "deepsmiles>=1.0.1",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+    "matplotlib>=3.8",
+    "nbformat>=5.10",
+    "numpy>=1.26,<3",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "plotly>=5.24",
+    "rdkit>=2024.3.5",
+    "scikit-learn>=1.4",
+    "selfies>=2.1",
+    "torch==2.11.0",
+    "torch-geometric>=2.5",
+    "transformers>=4.45",
+    "huggingface-hub>=0.24",
+    "tqdm>=4.66",
+    "xgboost>=2.1",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
